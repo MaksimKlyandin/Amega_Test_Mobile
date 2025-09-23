@@ -1,7 +1,7 @@
 // tests/signInButton.test.js
 
-describe('Sign In Button Test', () => {
-    it('should click on Sign In button successfully', async () => {
+describe('Fundix app E2E test', () => {
+    it('should Sign in - Sell USD - Close position - Sign out', async () => {
         /*const signInButton = $('~Sign in'); 
         await signInButton.waitForDisplayed({
             timeout: 15000,
